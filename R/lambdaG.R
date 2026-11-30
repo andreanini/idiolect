@@ -134,6 +134,7 @@ apply_lambdaG <- function(x, q.data, k.data, ref.data, N, r, sqrt.correction, ha
   if(sqrt.correction == TRUE){
 
     qtokens <- quanteda::corpus(q.sents) |>
+      tokens() |>
       ntoken() |>
       sum()
 
@@ -146,6 +147,7 @@ apply_lambdaG <- function(x, q.data, k.data, ref.data, N, r, sqrt.correction, ha
     qcorpus <- quanteda::corpus(q.sents)
 
     qtokens <- qcorpus |>
+      tokens() |>
       ntoken() |>
       sum()
 
